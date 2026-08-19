@@ -1,0 +1,663 @@
+Student_ID,Course,Attendance,Assignment_Score,Exam_Score,Study_Hours,Programme,Campus,Final_Result
+STU-1596,Introduction to Statistics,73.8,70.9,57.6,,Business,City Campus,Pass
+STU-1154,Marketing Fundamentals,87.2,83.1,74.1,15.4,BUSINESS,North Campus,Pass
+STU-1548,Psychology 101,67.2,87.3,73.8,12.9,ARTS,West Campus,Pass
+STU-1290,Organic Chemistry,79.6,87.2,89.8,15.5,Health Sciences,City Campus,Distinction
+STU-1412,World History,78.8,73.3,47.6,9.4,Arts,City Campus,Pass
+STU-1337,Calculus I,71.8,76.1,84.7,10.5,Engineering,City  Campus,Pass
+STU-1143,Physics I,69.7,100.0,90.6,5.5,Engineering,North Campus,Distinction
+STU-1618,Academic Writing,95.0,94.9,95.8,10.8,Arts,City Campus,Distinction
+STU-1454,Calculus I,56.0,77.6,75.6,4.3,Engineering,North Campus,Pass
+STU-1603,Physics I,96.4,92.5,83.8,10.4,Engineering,City Campus,Distinction
+STU-1210,Calculus I,65.5,58.3,50.8,8.7,Engineering,North Campus,Pass
+STU-1257,Introduction to Statistics,94.8,96.0,75.9,13.7,Business,North Campus,Pass
+STU-1494,Data Structures  ,61.8,78.9,60.0,11.0,Computer Science,North Campus,Pass
+STU-1194,Academic Writing,80.4,77.0,71.5,11.8,Arts,North Campus,Pass
+STU-1630,Introduction to Statistics,74.7,75.5,80.5,9.8,Business,City Campus,Pass
+STU-1571,Psychology 101,62.1,76.0,77.1,10.3,Arts,North Campus,Pass
+STU-1415,Data Structures,74.0,93.3,83.8,7.6,computer science,City Campus,Distinction
+STU-1298, Organic Chemistry ,,80.7,90.5,11.0,Health Sciences,West Campus,Distinction
+STU-1398,Marketing Fundamentals,87.6,99.4,77.9,8.3,Business,North Campus,Distinction
+STU-1396,Introduction to Statistics,79.5,60.7,48.0,8.6,Business,West Campus,Pass
+STU-1507,Introduction to Statistics,55.2,79.3,64.4,3.9,Business,North Campus,Pass
+STU-1650, Data Structures ,78.7,58.6,58.4,1.0,Computer science,City Campus,Pass
+STU-1139,Calculus I,69.0,79.3,81.3,7.2,engineering,North Campus,Pass
+STU-1379,Psychology 101,72.7,80.5,67.4,9.8,Arts,City Campus,Pass
+STU-1380,Organic Chemistry,81.8,85.3,91.6,3.0,Health Sciences,West Campus,Distinction
+STU-1233,Organic Chemistry,85.7,77.3,77.4,9.4,Health Sciences,City Campus,Pass
+STU-1599,Physics I,56.1,64.8,65.4,6.7,Engineering,West Campus,Pass
+STU-1442,Data Structures,77.9,57.7,53.1,0.3,Computer Science,North Campus,Pass
+STU-1526,Introduction to Statistics,80.5,70.5,63.8,8.6,Business,west campus,Pass
+STU-1425,Academic Writing,92.3,85.6,75.7,9.2,arts,North Campus,Pass
+STU-1203,Academic Writing,67.8,72.9,71.8,8.5,Arts,City Campus,Pass
+STU-1647, Academic Writing ,,88.7,73.5,7.6,Arts,North Campus,Pass
+STU-1058,Microeconomics,76.8,63.9,71.7,10.9,Business,West Campus,Pass
+STU-1431,Physics I,73.8,65.7,86.3,14.9,Engineering,North Campus,Pass
+STU-1205,Psychology 101,62.8,74.8,72.7,3.1,Arts,North Campus,Pass
+STU-1434,Microeconomics,80.1,80.5,86.0,1.0,Business,west campus,Pass
+STU-1221,Microeconomics,99.6,58.2,78.1,0.0,Business,North Campus,Pass
+STU-1508,Microeconomics,91.1,100.0,94.2,10.9,Business,City Campus,Distinction
+STU-1071,Academic Writing,100.0,77.7,87.1,16.9,arts,City Campus,Pass
+STU-1361,Psychology 101,89.4,76.3,67.1,,arts,North Campus,Pass
+STU-1486,Introduction to Statistics,71.6,84.2,94.1,9.1,Business,West Campus,Distinction
+STU-1237,Organic Chemistry,78.4,100.0,86.6,10.7,Health Sciences,City Campus,Distinction
+STU-1141,World History,74.9,83.9,99.2,11.1,ARTS,North Campus,Distinction
+STU-1469,Data Structures,100.0,90.7,89.6,7.9,Computer Science,City Campus,Distinction
+STU-1386,Microeconomics,69.0,81.8,65.7,13.7,Business,North Campus ,Pass
+STU-1438,Psychology 101  ,82.9,60.9,54.8,5.9,Arts,City Campus,Pass
+STU-1246,Calculus I,75.6,88.4,84.5,10.7,Engineering,City Campus,Distinction
+STU-1576,Academic Writing,76.8,85.5,77.1,6.9,Arts,West Campus,Pass
+STU-1368,Marketing Fundamentals  ,100.0,87.5,84.3,10.0,Business,west campus,Distinction
+STU-1420, Data Structures ,95.1,93.4,91.9,4.7,Computer science,West Campus,Distinction
+STU-1143,Physics I,69.7,100.0,90.6,5.5,Engineering,North Campus,Distinction
+STU-1218,Data Structures,77.3,64.6,65.1,7.7,Computer Science,North Campus,Pass
+STU-1229,Physics I,95.7,89.6,100.0,8.6,engineering,City Campus,Distinction
+STU-1236,Microeconomics,57.2,79.1,61.9,,Business,West Campus,Pass
+STU-1100,Physics I,88.1,78.6,83.8,,engineering,north campus,Pass
+STU-1479,Organic Chemistry,99.2,100.0,100.0,13.8,Health Sciences,North Campus,Distinction
+STU-1385,World History,89.2,56.2,44.1,12.8,Arts,City Campus,Fail
+STU-1142,Psychology 101,85.8%,97.9,100.0,7.8,Arts,West Campus,Distinction
+STU-1377,Marketing Fundamentals,66.9,72.5,73.6,1.3,Business,North Campus,Pass
+STU-1404,Academic Writing,63.4,97.2,99.1,11.5,Arts,North Campus,Distinction
+STU-1535,Psychology 101,71.0,81.6,57.7,0.0,Arts,North Campus,Pass
+STU-1581,Organic Chemistry,54.7,70.2,57.4,7.2,health sciences,North Campus,Pass
+STU-1307,Data Structures,,81.5,59.6,9.7,Computer Science,North Campus,Pass
+STU-1561,Marketing Fundamentals  ,65.6,60.0,53.3,1.9,Business,North Campus,Pass
+STU-1564,Academic Writing,72.6,82.0,73.0,14.1,Arts,West Campus,Pass
+STU-1373,Calculus I,92.2,92.7,94.7,,Engineering,West Campus,Distinction
+STU-1286,Organic Chemistry,94.6,73.3,62.6,1.2,Health Sciences,North Campus,Pass
+STU-1459,Academic Writing,72.2,61.4,60.5,5.7,Arts,North Campus,Pass
+STU-1054,Calculus I,78.9,80.3,83.7,6.9,Engineering,North Campus,Pass
+STU-1602, Marketing Fundamentals ,86.5,77.9,82.7,7.3,BUSINESS,City Campus,Pass
+STU-1111,Calculus I,89.2,77.3,68.4,5.4,Engineering,West Campus,Pass
+STU-1156,Marketing Fundamentals,88.9,85.8,87.1,9.9,Business,West Campus ,Distinction
+STU-1609,Marketing Fundamentals,86.3,68.7,63.7,13.6,Business,North Campus,Pass
+STU-1023,Marketing Fundamentals,74.0,95.6,79.2,10.2,Business,North Campus,Distinction
+STU-1295,Marketing Fundamentals,92.5,69.2,67.1,8.1,Business,North Campus,Pass
+STU-1317,Microeconomics,55.5,63.0,81.6,4.2,Business,West Campus,Pass
+STU-1485,Data Structures,55.9,100.0,100.0,13.1,Computer Science,City Campus,Distinction
+STU-1467,Calculus I,88.2,75.9,69.8,14.9,Engineering,City Campus,Pass
+STU-1282,Calculus I,100.0,100.0,89.7,50.0,Engineering,West Campus ,Distinction
+STU-1180,Psychology 101,70.6,,87.0,14.0,ARTS,North Campus,Pass
+STU-1110,Calculus I,82.7,86.6,77.8,8.3,Engineering,North Campus,Pass
+STU-1169,Academic Writing,85.8,84.3,85.2,7.2,Arts,North Campus,Pass
+STU-1222,World History,78.8,88.5,72.9,9.2,ARTS,City  Campus,Pass
+STU-1274,Data Structures,96.0,94.1,84.5,4.9,Computer Science,North Campus,Distinction
+STU-1263,World History,73.2,92.1,79.0,11.4,Arts,North Campus,Pass
+STU-1376,Microeconomics,72.1,78.6,73.8,10.9,Business,North Campus,Pass
+STU-1075,Marketing Fundamentals,86.2,90.5,74.5,,Business,North Campus,Pass
+STU-1201, Psychology 101 ,90.4,93.8,96.6,5.4,Arts,West Campus,Distinction
+STU-1514,Psychology 101,100.0,100.0,100.0,14.1,Arts,North Campus,Distinction
+STU-1408,Organic Chemistry,57.1,83.0,59.2,15.2,Health Sciences,City Campus,Pass
+STU-1305,Introduction to Statistics,62.9,59.2,57.3,8.0,Business,City Campus,Pass
+STU-1483,Organic Chemistry,63.6,91.1,88.0,11.7,Health Sciences,North Campus,Distinction
+STU-1430,World History,86.1,100.0,100.0,7.7,Arts,City Campus,Distinction
+STU-1099,Calculus I,69.4,89.3,77.5,12.1,Engineering,City Campus,Pass
+STU-1278,Marketing Fundamentals,49.1,87.7,81.4,12.1,Business,North Campus,Pass
+STU-1309,Marketing Fundamentals,70.1,76.8,74.8,5.2,Business,West Campus,Pass
+STU-1452,Academic Writing,79.6,90.1,76.8,11.8,Arts,City Campus,Pass
+STU-1047,Physics I,76.2,89.9,88.9,6.9,Engineering,City Campus,Distinction
+STU-1292,World History,-1.0,99.7,100.0,14.4,Arts,North Campus,Distinction
+STU-1147,Calculus I,59.6,73.9,81.4,0.9,Engineering,City Campus,Pass
+STU-1387,Data Structures,71.2,72.5,57.6,11.6,Computer Science,West Campus,Pass
+STU-1135,Physics I,62.6,82.1,75.2,9.9,Engineering,City Campus,Pass
+STU-1418,Marketing Fundamentals,80.9,79.9,78.2,4.1,Business,west campus,Pass
+STU-1116,Academic Writing,70.4,95.5,86.2,11.6,Arts,City Campus,Distinction
+STU-1193,Academic Writing  ,85.0,99.3,98.3,10.5,Arts,city campus,Distinction
+STU-1271,Psychology 101,70.8,72.6,72.4,3.0,Arts,West Campus,Pass
+STU-1542,Organic Chemistry,,59.7,49.1,6.9,Health Sciences,West Campus,Pass
+STU-1187,Academic Writing,80.7,77.1,90.1,9.6,Arts,West Campus,Pass
+STU-1250,Psychology 101,99.4,,90.7,7.5,Arts,North Campus,Distinction
+STU-1518,Marketing Fundamentals,78.7,83.4,75.8,6.2,Business,North Campus,Pass
+STU-1214,Organic Chemistry,85.4,70.6,52.4,13.7,Health Sciences,North Campus,Pass
+STU-1626,Organic Chemistry,59.2,78.7,63.8,5.2,Health Sciences,City Campus,Pass
+STU-1133,Organic Chemistry,62.1,92.7,85.3,4.8,Health Sciences,City Campus,Distinction
+STU-1245,Introduction to Statistics,,75.7,82.0,,Business,West Campus,Pass
+STU-1402,Microeconomics,92.0,100.0,94.2,14.2,Business,North Campus,Distinction
+STU-1056,Physics I,91.1,65.0,80.5,6.7,Engineering,West Campus,Pass
+STU-1633,Introduction to Statistics,75.6,90.7,82.6,5.6,BUSINESS,City Campus,Distinction
+STU-1549,Psychology 101,66.9,70.1,59.8,7.2,Arts,City Campus,Pass
+STU-1014,Physics I,65.5,62.4,46.4,4.2,Engineering,North Campus ,Pass
+STU-1409,Introduction to Statistics  ,60.8,73.9,47.0,6.5,business,West Campus,Pass
+STU-1569,Data Structures,95.6,74.3,70.0,6.6,Computer Science,North Campus ,Pass
+STU-1149,Marketing Fundamentals,81.7,81.1,64.3,2.4,Business,City  Campus,Pass
+STU-1061,Marketing Fundamentals,82.6,68.0,65.7,8.3,business,West Campus,Pass
+STU-1156,Marketing Fundamentals,88.9,85.8,87.1,9.9,Business,West Campus ,Distinction
+STU-1390,World History,71.8,90.3,98.7,12.3,Arts,North Campus,Distinction
+STU-1109,Psychology 101,70.9,80.3,70.3,8.5,Arts,City Campus,Pass
+STU-1509,World History,83.0,91.3,86.9,9.0,Arts,West Campus,Distinction
+STU-1189,Calculus I,95.6,100.0,100.0,13.1,Engineering,West Campus,Distinction
+STU-1320,Physics I,56.2,62.5,53.2,11.4,Engineering,North Campus,Pass
+STU-1004,Academic Writing,57.7,81.3,61.7,,Arts,North Campus ,Pass
+STU-1324, Marketing Fundamentals ,44.9,93.4,81.2,,Business,West Campus,Distinction
+STU-1102,Physics I,85.0,90.1,78.9,3.8,engineering,City Campus,Pass
+STU-1642,Physics I,83.1,74.5,61.1,4.9,Engineering,West Campus,Pass
+STU-1223,Calculus I,92.5,93.4,88.0,11.2,Engineering,West Campus,Distinction
+STU-1273,Organic Chemistry,76.5,73.5,68.6,10.8,Health Sciences,West Campus,Pass
+STU-1053,Psychology 101,95.4,73.3,75.2,12.3,Arts,West Campus,Pass
+STU-1018, Academic Writing ,69.7,100.0,93.8,7.8,Arts,North Campus,Distinction
+STU-1378,Psychology 101,87.0,65.3,59.9,7.9,Arts,west campus,Pass
+STU-1051,Psychology 101,75.7,81.2,73.3,8.1,Arts,North Campus,Pass
+STU-1597,Data Structures,,97.3,100.0,13.2,Computer Science,North Campus,Distinction
+STU-1160,World History,70.9,79.8,83.7,,Arts,North Campus,Pass
+STU-1388,Introduction to Statistics,64.5,78.1,70.8,11.6,Business,west campus,Pass
+STU-1344,Physics I,58.1,63.7,31.8,4.5,Engineering,West Campus,Fail
+STU-1608,World History,81.2,87.4,75.5,11.5,Arts,City Campus,Pass
+STU-1563,Introduction to Statistics,91.7,70.1,57.5,8.4,Business,City Campus,Pass
+STU-1558,World History,90.3,89.2,94.4,8.8,Arts,West Campus,Distinction
+STU-1031,World History,78.2,78.2,76.5,1.8,arts,City Campus,Pass
+STU-1331, Organic Chemistry ,67.8,81.9,74.8,15.0,Health Sciences,North Campus,Pass
+STU-1253,Physics I,89.1,94.9,81.4,16.0,Engineering,North Campus,Distinction
+STU-1625,Organic Chemistry,45.1,73.9,79.9,2.3,Health Sciences,West Campus,Pass
+STU-1117,Marketing Fundamentals,76.3,100.0,100.0,7.0,Business,West Campus,Distinction
+STU-1355,Psychology 101,70.5,82.0,77.0,6.9,Arts,City Campus,Pass
+STU-1531,Psychology 101,48.6,76.4,85.0,8.8,Arts,North Campus,Pass
+STU-1501,Introduction to Statistics,73.4,81.4,73.9,6.1,Business,West Campus,Pass
+STU-1645,Marketing Fundamentals,75.2,100.0,97.9,11.8,BUSINESS,City  Campus,Distinction
+STU-1052,Calculus I,91.7,73.5,72.0,7.1,Engineering,City  Campus,Pass
+STU-1622,Academic Writing,91.4,51.1,44.0,10.9,Arts,North Campus,Fail
+STU-1260,Data Structures,100.0,70.6,92.8,13.7,Computer Science,city campus,Pass
+STU-1330, Data Structures ,66.4,,62.9,3.1,Computer Science,City Campus,Pass
+STU-1301,Calculus I,81.0,66.2,64.3,6.7,Engineering,City Campus,Pass
+STU-1450,Psychology 101,85.6,88.8,69.0,7.0,Arts,North Campus,Pass
+STU-1524,World History,84.7,89.6,67.6,7.3,Arts,City Campus,Pass
+STU-1458,Psychology 101,61.0,94.5,76.6,7.5,Arts,North Campus ,Pass
+STU-1059,World History,84.9,90.5,90.5,8.9,Arts,North Campus,Distinction
+STU-1334,Calculus I,53.1,77.5,75.1,12.3,Engineering,West Campus,Pass
+STU-1559,Calculus I,100.0,99.7,100.0,9.0,Engineering,West Campus,Distinction
+STU-1516,Microeconomics,84.3,85.6,83.4,5.5,Business,City Campus,Pass
+STU-1098,Marketing Fundamentals,69.0,74.3,71.3,6.7,Business,West Campus,Pass
+STU-1590,Data Structures,68.0,67.0,44.3,1.2,Computer Science,West Campus,Pass
+STU-1600,Data Structures,95.5,69.3,69.3,6.9,Computer Science,North Campus,Pass
+STU-1455,Marketing Fundamentals,61.5,82.2,69.2,5.1,business,North Campus,Pass
+STU-1321,Physics I,,88.7,78.3,10.4,Engineering,West Campus ,Pass
+STU-1024,Physics I,80.6,74.3,86.2,9.1,Engineering,West Campus,Pass
+STU-1308,Physics I,93.1,86.3,76.9,7.4,Engineering,West Campus,Pass
+STU-1426,Data Structures,98.5,84.3,61.1,4.2,Computer Science,North Campus,Pass
+STU-1192,Introduction to Statistics,71.3,95.8,83.0,15.2,Business,north campus,Distinction
+STU-1155,Marketing Fundamentals,,80.5,63.3,7.9,Business,north campus,Pass
+STU-1565,World History,100.0,85.5,87.7,1.8,Arts,North Campus,Distinction
+STU-1553,Introduction to Statistics,71.9,74.1,76.6,3.6,Business,West Campus,Pass
+STU-1243,Marketing Fundamentals,69.3,87.5,83.1,,Business,City Campus,Pass
+STU-1345,Data Structures,65.9,,65.9,4.4,Computer Science,North Campus,Pass
+STU-1249,Organic Chemistry  ,,88.4,80.6,9.8,Health Sciences,North Campus,Pass
+STU-1577,Calculus I,100.0,84.0,53.5,12.0,Engineering,city campus,Pass
+STU-1490,Introduction to Statistics  ,72.1,82.6,89.0,6.5,Business,City Campus,Distinction
+STU-1003,Introduction to Statistics,69.2,82.4,77.4,8.3,Business,North Campus,Pass
+STU-1240,Psychology 101,80.7,90.3,74.0,6.8,Arts,west campus,Pass
+STU-1640,Academic Writing,63.9,63.0,43.8,4.9,Arts,North Campus ,Pass
+STU-1083,Physics I,91.9,71.9,74.3,14.2,Engineering,West Campus,Pass
+STU-1372,Academic Writing,57.5,63.4,64.1,4.8,Arts,City Campus,Pass
+STU-1611,Introduction to Statistics,77.7,78.5,64.7,8.9,Business,West Campus,Pass
+STU-1284,Organic Chemistry,61.4,78.4,82.0,8.0,Health Sciences,West Campus,Pass
+STU-1587,Calculus I,70.9,78.3,68.0,6.0,Engineering,City Campus,Pass
+STU-1039,Psychology 101,81.8,86.2,71.5,,Arts,City Campus,Pass
+STU-1511,Marketing Fundamentals,93.2,100.0,100.0,13.5,Business,City Campus,Distinction
+STU-1353, Calculus I ,96.3,81.6,83.1,10.3,Engineering,West Campus,Pass
+STU-1639,Introduction to Statistics,96.1,84.2,65.3,2.2,Business,North Campus,Pass
+STU-1011,Academic Writing,100.0,90.4,84.1,9.9,Arts,City Campus,Distinction
+STU-1064,Organic Chemistry,69.4,78.0,79.3,20.4,Health Sciences,North Campus,Pass
+STU-1033,World History,65.0,89.3,100.0,10.6,Arts,City Campus,Distinction
+STU-1432,Introduction to Statistics,83.2,83.9,76.5,7.2,Business,West Campus,Pass
+STU-1395,Organic Chemistry,99.0,96.9,100.0,3.5,Health Sciences,North Campus,Distinction
+STU-1393,World History,74.9,93.1,93.2,12.8,Arts,City Campus,Distinction
+STU-1352,Organic Chemistry,64.1,61.3,63.9,8.7,Health Sciences,West Campus,Pass
+STU-1026,Calculus I,88.9,95.4,88.2,11.0,Engineering,West Campus,Distinction
+STU-1560,Data Structures,84.1,78.5,84.1,4.0,computer science,City Campus,Pass
+STU-1533,Microeconomics,76.2,91.3,90.9,8.2,Business,North Campus,Distinction
+STU-1588,Organic Chemistry,69.3,,42.9,8.8,Health Sciences,North Campus,Pass
+STU-1440,Marketing Fundamentals,78.4,93.5,80.2,15.5,Business,West Campus,Distinction
+STU-1629,Microeconomics,85.2,72.6,52.4,5.1,Business,City Campus,Pass
+STU-1582,Psychology 101,79.4,81.4,68.5,,Arts,North Campus,Pass
+STU-1366,Data Structures,82.3,58.0,50.4,0.4,Computer Science,North Campus,Pass
+STU-1279,Calculus I,60.4,81.5,56.4,9.5,Engineering,West Campus,Pass
+STU-1090,Psychology 101  ,72.9,93.6,60.7,12.1,Arts,West Campus,Pass
+STU-1066,Microeconomics,77.2,92.6,82.4,2.4,Business,City Campus,Distinction
+STU-1427,Marketing Fundamentals,89.0,84.4,69.9,7.8,Business,City Campus,Pass
+STU-1384,World History,110.0,87.2,79.2,10.2,Arts,North Campus,Pass
+STU-1241,World History,62.8,70.0,63.6,8.5,Arts,North Campus,Pass
+STU-1637,World History,72.9,78.4,69.5,3.5,Arts,City Campus,Pass
+STU-1488,Microeconomics,51.2,91.1,96.5,13.9,Business,City Campus,Distinction
+STU-1230,Academic Writing,92.4,77.9,74.2,10.9,Arts,North Campus ,Pass
+STU-1506,Introduction to Statistics,67.9,68.4,39.8,4.5,Business,West Campus,Pass
+STU-1188,Academic Writing,92.7,69.9,67.1,5.4,Arts,city campus,Pass
+STU-1595,Psychology 101,68.9,63.7,56.1,5.2,Arts,City Campus,Pass
+STU-1424,Microeconomics,79.4%,89.5,87.9,11.3,Business,North Campus,Distinction
+STU-1041,Calculus I,54.4,56.6,52.9,13.1,Engineering,west campus,Pass
+STU-1049,World History,76.1,88.0,90.3,1.4,Arts,West Campus ,Distinction
+STU-1579,Physics I,88.5,89.6,92.2,9.3,Engineering,City Campus,Distinction
+STU-1359,Academic Writing,70.0,78.1,76.5,7.8,Arts,North Campus,Pass
+STU-1173,Introduction to Statistics,,88.4,82.7,11.7,Business,West Campus,Pass
+STU-1631,Data Structures,70.7,91.1,92.5,16.5,computer science,City Campus,Distinction
+STU-1544,Organic Chemistry,78.7,80.4,62.8,14.6,Health Sciences,North Campus ,Pass
+STU-1578,Organic Chemistry,104.0,78.3,61.8,13.9,Health Sciences,City  Campus,Pass
+STU-1443,Organic Chemistry,83.0,100.0,99.2,13.1,Health Sciences,north campus,Distinction
+STU-1472, Introduction to Statistics ,94.9,83.6,91.2,7.8,Business,West Campus,Distinction
+STU-1281,Marketing Fundamentals,85.7,,50.2,10.2,Business,North Campus,Pass
+STU-1057, Psychology 101 ,69.8%,53.8,51.3,45.0,ARTS,City Campus,Pass
+STU-1262,Marketing Fundamentals,73.2,86.3,73.7,9.6,Business,City Campus,Pass
+STU-1072,Microeconomics,79.0,74.3,63.3,0.0,Business,City Campus,Pass
+STU-1471,Physics I,63.2,76.3,74.0,0.5,Engineering,North Campus ,Pass
+STU-1146,Calculus I,60.6%,88.8,75.8,7.4,Engineering,West Campus,Pass
+STU-1091,Microeconomics,69.6,71.0,64.0,5.0,Business,North Campus,Pass
+STU-1167,Introduction to Statistics,67.8,78.8,69.0,,Business,City Campus,Pass
+STU-1322,Data Structures,77.7,100.0,100.0,20.7,Computer Science,north campus,Distinction
+STU-1171,Organic Chemistry,70.4,92.7,96.8,10.0,Health Sciences,West Campus,Distinction
+STU-1055,Organic Chemistry,77.8,86.8,92.3,14.6,Health Sciences,West Campus,Distinction
+STU-1446,Organic Chemistry,78.9,88.5,81.2,15.6,Health Sciences,North Campus,Pass
+STU-1341,Microeconomics,70.5,69.7,66.8,10.2,Business,North Campus,Pass
+STU-1382,World History,54.2,60.9,56.9,7.6,Arts,City Campus,Pass
+STU-1067,Calculus I,74.4,66.6,70.6,9.9,Engineering,North Campus,Pass
+STU-1306,Organic Chemistry,,92.0,83.9,8.7,Health Sciences,West Campus,Distinction
+STU-1410,Marketing Fundamentals  ,79.8,84.6,74.3,4.8,Business,North Campus,Pass
+STU-1272,Microeconomics,92.1,72.9,58.8,6.1,Business,West Campus ,Pass
+STU-1118,Academic Writing,82.2,100.0,94.5,6.8,Arts,North Campus,Distinction
+STU-1510,Calculus I,90.2,95.6,91.7,9.9,engineering,North Campus,Distinction
+STU-1121,Organic Chemistry,78.3,48.7,53.7,4.4,Health Sciences,West Campus,Pass
+STU-1400,Academic Writing,,94.9,92.0,16.9,Arts,City Campus,Distinction
+STU-1244,Calculus I,67.8,58.7,55.9,9.3,Engineering,City Campus,Pass
+STU-1088,Microeconomics,66.7,86.1,76.2,11.3,Business,City Campus,Pass
+STU-1215,Psychology 101,99.4,77.7,80.8,7.3,Arts,North Campus,Pass
+STU-1174,World History,92.3,56.7,66.4,3.2,arts,City  Campus,Pass
+STU-1500,Psychology 101,77.4,100.0,100.0,8.4,Arts,City Campus,Distinction
+STU-1119,Academic Writing,77.7,85.9,70.1,13.3,arts,city campus,Pass
+STU-1120,Calculus I,64.4,94.9,76.3,11.3,Engineering,West Campus,Pass
+STU-1371,Physics I,70.9,89.3,77.8,12.6,Engineering,West Campus,Pass
+STU-1336,Psychology 101,82.8,96.4,100.0,14.8,Arts,City Campus,Distinction
+STU-1647, Academic Writing ,,88.7,73.5,7.6,Arts,North Campus,Pass
+STU-1389,Organic Chemistry,100.0,78.0,62.3,6.1,Health Sciences,City Campus,Pass
+STU-1319,Academic Writing,61.9,85.6,59.1,13.1,Arts,West Campus,Pass
+STU-1163,Introduction to Statistics,76.2,78.1,71.7,8.4,Business,West Campus ,Pass
+STU-1115,Introduction to Statistics,73.3,91.5,72.9,12.0,Business,North Campus,Pass
+STU-1159,Physics I,78.5,85.7,81.4,13.1,Engineering,City Campus,Pass
+STU-1151,Microeconomics,100.0,78.6,72.5,9.6,Business,City Campus,Pass
+STU-1285,Data Structures,84.7,96.6,75.2,10.0,Computer Science,West Campus,Pass
+STU-1539,World History,85.9,82.2,70.3,12.1,Arts,City Campus,Pass
+STU-1032,Physics I,100.0,97.1,94.5,2.8,Engineering,City Campus,Distinction
+STU-1334,Calculus I,53.1,77.5,75.1,12.3,Engineering,West Campus,Pass
+STU-1021,Calculus I,65.9,75.1,82.8,10.5,Engineering,West Campus,Pass
+STU-1114,Marketing Fundamentals,84.7,98.4,94.5,12.6,business,West Campus,Distinction
+STU-1419,Marketing Fundamentals,71.6,74.8,65.8,3.8,Business,North Campus,Pass
+STU-1001,World History,100.0,88.5,75.5,7.1,Arts,North Campus,Pass
+STU-1515,Organic Chemistry,92.0,84.2,79.2,11.5,Health Sciences,West Campus,Pass
+STU-1340,Psychology 101,91.6,86.0,91.7,4.5,Arts,City Campus,Distinction
+STU-1259,Organic Chemistry,73.5,69.6,52.5,3.7,Health Sciences,West Campus,Pass
+STU-1634, Marketing Fundamentals ,78.7,100.0,91.1,,Business,City Campus,Distinction
+STU-1554,Organic Chemistry,79.4,94.1,87.4,14.4,Health Sciences,West Campus,Distinction
+STU-1456,Academic Writing,55.4,92.0,74.0,11.0,Arts,West Campus,Pass
+STU-1383,World History,53.5,70.9,84.2,9.2,Arts,North Campus,Pass
+STU-1005,World History,100.0,96.0,78.6,9.6,Arts,West Campus,Distinction
+STU-1460,Introduction to Statistics,99.9,100.0,96.1,7.4,Business,north campus,Distinction
+STU-1081,Marketing Fundamentals,77.2,72.3,63.1,12.2,Business,city campus,Pass
+STU-1615,Physics I,75.7,72.0,76.9,9.4,Engineering,City Campus,Pass
+STU-1027,Calculus I,69.4,74.5,57.8,7.6,Engineering,West Campus,Pass
+STU-1362,Organic Chemistry,71.6,75.3,65.5,,Health Sciences,city campus,Pass
+STU-1217,Psychology 101  ,61.8,,45.2,1.7,Arts,North Campus,Fail
+STU-1465,Microeconomics,68.7,91.4,80.6,17.6,Business,west campus,Pass
+STU-1328, Introduction to Statistics ,88.6,74.4,80.5,5.9,Business,West Campus,Pass
+STU-1325,World History,64.3,66.9,53.0,8.1,Arts,North Campus,Pass
+STU-1148,Data Structures,90.1,82.0,72.6,6.4,computer science,City Campus,Pass
+STU-1015,Physics I,99.0,95.8,95.1,7.9,Engineering,west campus,Distinction
+STU-1175,Physics I,77.7,68.9,57.9,6.4,Engineering,West Campus,Pass
+STU-1087,Academic Writing,68.0,84.1,79.3,12.6,arts,city campus,Pass
+STU-1166,Data Structures,73.2,77.4,66.7,12.4,Computer Science,north campus,Pass
+STU-1575,Data Structures,60.2,74.5,45.4,17.5,Computer Science,West Campus,Pass
+STU-1060,Psychology 101,92.4,100.0,82.8,16.4,Arts,city campus,Distinction
+STU-1568,Physics I,79.5,94.1,86.5,13.4,Engineering,North Campus,Distinction
+STU-1165, Marketing Fundamentals ,75.3,72.1,77.5,4.4,BUSINESS,City Campus,Pass
+STU-1347,World History,77.7,65.4,55.2,10.2,Arts,City Campus,Pass
+STU-1293,Introduction to Statistics,100.0,94.4,100.0,14.7,Business,City Campus,Distinction
+STU-1042,Microeconomics,89.0,90.9,89.2,10.2,Business,North Campus,Distinction
+STU-1391,Microeconomics,74.9,76.7,76.9,7.7,Business,City Campus,Pass
+STU-1080,Organic Chemistry,91.6,99.4,95.3,9.2,Health Sciences,North Campus,Distinction
+STU-1464,Organic Chemistry,,99.8,86.6,6.3,Health Sciences,West Campus,Distinction
+STU-1029,Data Structures,68.0,68.8,59.0,11.0,Computer Science,City Campus,Pass
+STU-1451,Calculus I,89.3,100.0,97.7,,Engineering,City  Campus,Distinction
+STU-1358,Psychology 101,100.0,77.0,61.2,10.4,Arts,North Campus,Pass
+STU-1493,Data Structures,59.3,100.0,88.1,7.9,Computer Science,City Campus,Distinction
+STU-1369,Academic Writing,101.5,87.1,87.2,6.0,Arts,City Campus,Distinction
+STU-1314,Physics I,73.2,96.9,97.7,15.1,Engineering,West Campus,Distinction
+STU-1085, Academic Writing ,68.7,73.5,63.4,3.5,Arts,west campus,Pass
+STU-1063,Introduction to Statistics,68.8,,78.7,4.2,Business,North Campus,Pass
+STU-1641,Microeconomics,61.3,73.0,61.4,6.1,Business,North Campus ,Pass
+STU-1137,World History,68.5,88.1,76.8,4.9,Arts,City Campus,Pass
+STU-1112,World History,86.6,59.5,60.2,45.0,Arts,West Campus,Pass
+STU-1195,Calculus I,72.6,70.0,74.1,5.9,Engineering,City Campus,Pass
+STU-1453,Psychology 101,61.3,57.9,56.6,7.0,Arts,North Campus,Pass
+STU-1044,Psychology 101,70.0,77.0,77.1,6.6,Arts,City Campus,Pass
+STU-1448,Microeconomics,-5.0,98.3,94.0,11.5,Business,West Campus,Distinction
+STU-1329,Academic Writing,67.6,77.6,88.7,12.8,Arts,West Campus,Pass
+STU-1294,Data Structures,68.6,70.0,64.4,6.5,Computer Science,City Campus,Pass
+STU-1130,Academic Writing,86.0,88.4,78.8,10.4,Arts,City Campus,Pass
+STU-1592,Psychology 101,63.2,67.1,75.4,9.1,ARTS,North Campus,Pass
+STU-1219,Microeconomics,,97.0,99.3,9.5,Business,West Campus,Distinction
+STU-1097,Introduction to Statistics,93.0,92.0,78.0,12.6,Business,West Campus,Pass
+STU-1125,Academic Writing,77.0,83.5,92.9,11.9,Arts,City Campus,Distinction
+STU-1624,Organic Chemistry,81.9,96.4,75.2,3.5,Health Sciences,City Campus,Pass
+STU-1227,Introduction to Statistics,82.5,86.4,70.2,17.9,Business,City Campus,Pass
+STU-1178,Marketing Fundamentals,100.0,65.4,73.7,4.1,Business,West Campus ,Pass
+STU-1423,World History,77.9,62.9,63.3,10.6,Arts,City Campus,Pass
+STU-1636,Microeconomics,87.9,82.1,76.7,8.1,Business,west campus,Pass
+STU-1623,Marketing Fundamentals,83.6,76.0,57.6,4.7,BUSINESS,City Campus,Pass
+STU-1104,Organic Chemistry,74.5,58.1,53.4,4.8,Health Sciences,City Campus,Pass
+STU-1082, Academic Writing ,55.3,77.3,62.7,14.3,Arts,city campus,Pass
+STU-1405,Calculus I,55.2,62.0,45.8,9.5,engineering,North Campus,Pass
+STU-1598,Introduction to Statistics,81.6,88.2,85.0,11.7,business,North Campus,Distinction
+STU-1265,Introduction to Statistics,65.5,77.2,81.2,,Business,North Campus,Pass
+STU-1512,Data Structures,83.0,62.3,73.6,10.3,Computer Science,North Campus,Pass
+STU-1338,Data Structures,88.8,77.3,75.5,15.0,Computer Science,West Campus,Pass
+STU-1228,World History,84.7,95.4,95.0,13.6,Arts,West Campus,Distinction
+STU-1302,Calculus I,63.8,72.3,50.7,6.3,Engineering,North Campus,Pass
+STU-1620,Calculus I  ,89.3,94.4,73.9,5.1,Engineering,City Campus,Pass
+STU-1276,Marketing Fundamentals,68.0,68.0,67.5,8.1,Business,City Campus,Pass
+STU-1481,Psychology 101,82.8,,55.8,0.5,Arts,West Campus ,Pass
+STU-1264,Organic Chemistry,76.6,84.3,91.5,4.4,Health Sciences,north campus,Distinction
+STU-1187,Academic Writing,80.7,77.1,90.1,9.6,Arts,West Campus,Pass
+STU-1200,Academic Writing,78.5,74.9,67.3,11.2,Arts,West Campus,Pass
+STU-1254,Introduction to Statistics,84.9,68.1,70.0,12.3,Business,West Campus,Pass
+STU-1172,Microeconomics,77.2,77.7,80.9,1.3,Business,North Campus,Pass
+STU-1238,Marketing Fundamentals,94.7,75.0,53.2,9.9,Business,west campus,Pass
+STU-1466,Calculus I,75.0%,79.4,71.3,14.1,Engineering,North Campus,Pass
+STU-1140,Psychology 101,65.0,66.0,51.0,10.1,ARTS,North Campus ,Pass
+STU-1304,Introduction to Statistics,79.1,61.8,50.3,,business,City Campus,Pass
+STU-1268,Psychology 101,100.0,75.8,67.2,6.1,Arts,North Campus,Pass
+STU-1323, Introduction to Statistics ,67.8,83.1,64.0,9.9,Business,North Campus,Pass
+STU-1594, Psychology 101 ,99.8,80.8,84.7,6.4,ARTS,North Campus,Pass
+STU-1550,Organic Chemistry  ,93.2,65.7,68.0,,Health Sciences,City Campus,Pass
+STU-1213,World History  ,74.6,86.7,87.0,11.8,Arts,North Campus ,Distinction
+STU-1199,Organic Chemistry,75.2,100.0,83.8,7.3,Health Sciences,City Campus,Distinction
+STU-1356,Academic Writing,,63.5,76.5,5.9,Arts,city campus,Pass
+STU-1509,World History,83.0,91.3,86.9,9.0,Arts,West Campus,Distinction
+STU-1016,Microeconomics,75.0,88.2,71.4,10.3,Business,North Campus,Pass
+STU-1164,Calculus I,67.5,94.3,84.5,12.0,Engineering,West Campus,Distinction
+STU-1519,Introduction to Statistics,100.0,79.6,53.7,9.9,Business,North Campus,Pass
+STU-1478, Introduction to Statistics ,86.0,87.8,89.6,9.0,Business,City Campus,Distinction
+STU-1648,Calculus I,73.0,65.6,64.2,10.5,engineering,North Campus,Pass
+STU-1343,Organic Chemistry,82.6,75.1,75.2,6.0,Health Sciences,North Campus,Pass
+STU-1038, World History ,52.0,76.6,81.6,3.5,Arts,West Campus,Pass
+STU-1562,Microeconomics,82.8,85.0,82.8,5.9,Business,North Campus ,Pass
+STU-1207,Microeconomics,100.0,93.6,100.0,15.8,Business,City Campus,Distinction
+STU-1296,World History,78.5,95.7,82.5,8.5,Arts,city campus,Distinction
+STU-1521,World History,77.9,78.1,60.4,6.3,Arts,City Campus,Pass
+STU-1074,Marketing Fundamentals,67.0,81.0,62.0,9.3,Business,North Campus,Pass
+STU-1505,Marketing Fundamentals,100.0,100.0,100.0,10.9,Business,City Campus,Distinction
+STU-1105,Physics I,60.0,70.4,70.6,15.7,Engineering,City Campus,Pass
+STU-1397,Organic Chemistry,62.8,57.7,51.7,5.1,Health Sciences,West Campus,Pass
+STU-1547,Data Structures,86.7,66.5,71.2,12.9,Computer Science,North Campus,Pass
+STU-1017,Data Structures,87.2,85.5,85.9,12.6,Computer Science,North Campus,Distinction
+STU-1092,Data Structures,87.5,60.1,54.8,,Computer Science,North Campus,Pass
+STU-1089,Microeconomics,72.0%,99.5,100.0,12.1,Business,North Campus,Distinction
+STU-1491,Academic Writing,90.4,89.3,84.1,7.6,Arts,North Campus,Distinction
+STU-1206,Microeconomics,90.0,88.0,87.8,,BUSINESS,North Campus,Distinction
+STU-1103,Marketing Fundamentals,65.7,49.1,63.8,1.9,Business,West Campus ,Pass
+STU-1239,Academic Writing,80.5,80.4,62.1,9.9,Arts,West Campus,Pass
+STU-1492,Data Structures,95.2,78.8,91.7,9.6,Computer Science,City  Campus,Distinction
+STU-1247,Calculus I,89.8,90.1,91.0,7.2,Engineering,West Campus,Distinction
+STU-1158,Marketing Fundamentals,56.1,62.6,61.0,9.0,Business,West Campus,Pass
+STU-1327,Academic Writing,100.0,89.0,65.9,9.5,Arts,North Campus ,Pass
+STU-1134,Organic Chemistry,60.1,75.4,61.9,10.5,Health Sciences,North Campus,Pass
+STU-1473,Organic Chemistry,92.1,84.0,79.8,6.9,Health Sciences,city campus,Pass
+STU-1643,World History,77.0,100.0,100.0,5.9,Arts,West Campus,Distinction
+STU-1360,Organic Chemistry,83.6,61.4,61.0,5.9,Health Sciences,north campus,Pass
+STU-1019,Organic Chemistry,85.7,85.2,75.7,11.7,Health  Sciences,City  Campus,Pass
+STU-1122,World History,61.5,93.7,100.0,13.5,Arts,North Campus,Distinction
+STU-1150,World History,69.4%,99.6,90.0,10.7,Arts,North Campus,Distinction
+STU-1574,Physics I,87.2,65.3,70.5,9.0,Engineering,West Campus ,Pass
+STU-1275,World History,64.0,68.9,63.2,9.8,ARTS,North Campus,Pass
+STU-1300,Academic Writing,999.0,99.0,80.4,11.8,Arts,North Campus,Distinction
+STU-1586,Data Structures,54.5,76.4,64.2,17.1,Computer Science,City Campus,Pass
+STU-1312,Psychology 101,37.3,52.9,61.1,10.0,Arts,North Campus,Pass
+STU-1480,Introduction to Statistics,65.1,70.9,68.9,13.0,Business,North Campus,Pass
+STU-1546,Calculus I  ,62.3,81.4,60.1,11.7,Engineering,North Campus,Pass
+STU-1269,Psychology 101,94.9,95.9,97.4,11.5,Arts,North Campus,Distinction
+STU-1035,Data Structures,66.6,84.3,65.2,9.8,Computer Science,North Campus,Pass
+STU-1182, Marketing Fundamentals ,88.5,74.4,80.6,11.2,Business,North Campus,Pass
+STU-1185,Calculus I,88.8,100.0,96.5,16.5,Engineering,West Campus,Distinction
+STU-1407,Physics I,81.4,77.7,67.6,9.2,engineering,North Campus,Pass
+STU-1208,World History,86.9,79.0,61.4,10.7,Arts,North Campus,Pass
+STU-1421,Psychology 101,95.5,92.2,89.8,8.5,Arts,West Campus,Distinction
+STU-1095,World History,85.6,78.9,62.3,9.5,Arts,West Campus,Pass
+STU-1566,Microeconomics,72.1,89.5,91.4,6.5,Business,North Campus,Distinction
+STU-1499,Marketing Fundamentals,75.3,100.0,100.0,10.8,Business,North Campus,Distinction
+STU-1354,Data Structures,83.8,89.2,88.7,6.3,Computer Science,West Campus,Distinction
+STU-1381,Marketing Fundamentals,66.8,79.8,63.9,10.2,Business,City Campus,Pass
+STU-1411,Psychology 101,100.0,89.4,94.3,8.7,Arts,City Campus,Distinction
+STU-1123,World History,81.2,89.6,71.3,13.5,Arts,North Campus,Pass
+STU-1370,World History,76.3,96.1,62.2,11.5,Arts,north campus,Pass
+STU-1532,Microeconomics,69.1,53.8,48.9,8.9,Business,North Campus,Pass
+STU-1469,Data Structures,100.0,90.7,89.6,7.9,Computer Science,City Campus,Distinction
+STU-1365,Microeconomics,58.4,85.7,64.7,7.4,Business,North Campus,Pass
+STU-1079,Marketing Fundamentals,80.2,74.2,56.6,12.2,Business,City Campus,Pass
+STU-1351,Introduction to Statistics,96.7,71.3,71.5,1.9,Business,City Campus,Pass
+STU-1062, Calculus I ,75.9,87.4,80.3,60.0,Engineering,City Campus,Pass
+STU-1252,Microeconomics,55.5,72.7,67.3,12.6,business,City Campus,Pass
+STU-1126,Data Structures,87.4,77.6,92.8,6.0,Computer science,West Campus,Distinction
+STU-1522,Calculus I,100.0,89.9,81.3,5.1,Engineering,West Campus,Pass
+STU-1520,Organic Chemistry,100.0,95.7,85.4,10.5,Health Sciences,North Campus ,Distinction
+STU-1646,Organic Chemistry,,80.0,76.6,15.0,Health Sciences,North Campus,Pass
+STU-1348,Organic Chemistry,96.0,78.4,74.7,0.0,Health Sciences,West Campus,Pass
+STU-1543,World History,82.0,78.4,78.7,22.7,Arts,City Campus,Pass
+STU-1601,World History,100.0%,80.5,86.5,9.6,Arts,West Campus,Pass
+STU-1417,Microeconomics,58.6,47.1,57.0,1.6,Business,North Campus,Pass
+STU-1573,Microeconomics,83.2,81.6,63.3,7.3,Business,City Campus,Pass
+STU-1612,Data Structures,70.7,82.7,73.8,12.1,Computer Science,North Campus,Pass
+STU-1068,Psychology 101,57.9,62.9,53.5,10.6,Arts,City Campus,Pass
+STU-1025,Data Structures,72.5,84.8,78.8,5.6,Computer Science,City Campus,Pass
+STU-1078,Psychology 101  ,56.7,76.8,66.7,8.7,Arts,West Campus,Pass
+STU-1106,Psychology 101,98.3,87.7,82.7,14.3,Arts,North Campus,Pass
+STU-1169,Academic Writing,85.8,84.3,85.2,7.2,Arts,North Campus,Pass
+STU-1447,Marketing Fundamentals  ,86.1,100.0,97.4,9.1,Business,north campus,Distinction
+STU-1127,Data Structures,74.7,91.8,94.4,8.7,Computer science,North Campus,Distinction
+STU-1591,Calculus I,,97.5,84.5,,Engineering,West Campus,Distinction
+STU-1335,Academic Writing,82.5,83.5,72.2,9.9,Arts,North Campus,Pass
+STU-1527,Psychology 101,79.2,82.2,77.1,5.1,Arts,North Campus,Pass
+STU-1179,Academic Writing,72.7,74.7,62.2,6.3,arts,North Campus,Pass
+STU-1504,Introduction to Statistics,90.9,100.0,98.6,11.4,Business,West Campus,Distinction
+STU-1610,Data Structures,51.5,67.0,70.2,0.0,Computer Science,City Campus,Pass
+STU-1136,Psychology 101,53.2,65.6,60.6,9.2,Arts,West Campus,Pass
+STU-1224,World History,62.7,86.5,88.9,11.9,Arts,North Campus ,Distinction
+STU-1502, Marketing Fundamentals ,89.1,80.5,69.1,4.7,Business,City Campus,Pass
+STU-1649,Microeconomics,84.7,86.2,84.6,2.4,Business,City Campus,Distinction
+STU-1613,World History,73.1,80.6,84.3,5.1,Arts,City Campus,Pass
+STU-1628,Physics I,69.0,56.1,53.6,9.0,Engineering,City Campus,Pass
+STU-1094,Marketing Fundamentals,93.1,78.0,69.4,9.4,Business,North Campus,Pass
+STU-1364,Psychology 101,73.5,82.1,83.7,5.4,Arts,City Campus,Pass
+STU-1413,Organic Chemistry,69.6,78.7,84.6,5.2,Health Sciences,City Campus,Pass
+STU-1070,Marketing Fundamentals,69.7,98.7,78.9,10.7,Business,City Campus,Distinction
+STU-1037,Academic Writing  ,71.3,91.5,80.4,,Arts,City Campus,Pass
+STU-1297,Calculus I,58.2,62.6,72.8,6.8,Engineering,City Campus,Pass
+STU-1161,Academic Writing,79.3,68.0,58.9,7.1,Arts,West Campus,Pass
+STU-1363,Calculus I,82.7,98.3,91.5,13.0,Engineering,West Campus,Distinction
+STU-1012,Introduction to Statistics,,80.5,85.6,3.3,Business,west campus,Pass
+STU-1145,World History,,55.1,50.9,7.0,Arts,West Campus,Pass
+STU-1406,Microeconomics,99.7,69.0,63.9,2.4,Business,City Campus,Pass
+STU-1552,Psychology 101,66.3,88.4,75.4,9.6,Arts,North Campus,Pass
+STU-1428,Academic Writing,81.3,96.5,77.4,9.6,Arts,North Campus,Distinction
+STU-1128,Microeconomics,63.3,61.0,61.6,6.7,Business,West Campus,Pass
+STU-1497,Calculus I,89.3,61.9,64.6,1.6,Engineering,West Campus,Pass
+STU-1441,Academic Writing,54.7,64.7,57.2,7.8,Arts,West Campus,Pass
+STU-1303,Microeconomics,86.1,77.9,57.9,,Business,West Campus,Pass
+STU-1010,Data Structures,52.8,100.0,93.1,10.5,Computer Science,North Campus,Distinction
+STU-1570,Microeconomics,89.8,65.6,55.7,8.8,Business,City Campus,Pass
+STU-1614,World History,56.2,76.9,62.4,10.0,Arts,North Campus,Pass
+STU-1177,Marketing Fundamentals,69.8,89.8,89.6,13.8,Business,West Campus,Distinction
+STU-1232,Calculus I,49.9,50.7,30.7,3.5,Engineering,North Campus,Fail
+STU-1211,Organic Chemistry,58.4,73.4,68.3,11.4,Health Sciences,North Campus,Pass
+STU-1129,Data Structures,81.1,69.7,64.5,12.5,Computer Science,north campus,Pass
+STU-1144,Psychology 101,90.5,68.7,74.6,,Arts,West Campus,Pass
+STU-1242,Organic Chemistry,,79.5,79.1,9.3,Health Sciences,North Campus,Pass
+STU-1008,Calculus I  ,68.7,100.0,84.3,4.2,Engineering,City Campus,Distinction
+STU-1591,Calculus I,,97.5,84.5,,Engineering,West Campus,Distinction
+STU-1299,Data Structures,70.2,85.6,75.3,6.3,computer science,north campus,Pass
+STU-1311,World History,73.5,73.9,73.3,8.5,Arts,West Campus,Pass
+STU-1436,Microeconomics,85.8,87.5,71.8,7.8,Business,City  Campus,Pass
+STU-1255,Data Structures,53.4,70.2,71.8,7.5,Computer Science,north campus,Pass
+STU-1429,World History,94.0,99.7,88.8,12.4,arts,North Campus,Distinction
+STU-1474,Organic Chemistry,,91.3,92.0,5.0,Health Sciences,City Campus,Distinction
+STU-1572,Data Structures,69.3,78.6,84.7,13.3,Computer Science,North Campus,Pass
+STU-1604,Introduction to Statistics,66.9,78.4,80.7,7.3,Business,North Campus,Pass
+STU-1361,Psychology 101,89.4,76.3,67.1,,arts,North Campus,Pass
+STU-1009,Microeconomics,89.8,85.3,72.6,8.3,business,North Campus,Pass
+STU-1157,Psychology 101,78.7,88.2,81.8,5.6,Arts,West Campus,Pass
+STU-1028,Introduction to Statistics,52.3,50.5,56.1,9.4,Business,West Campus,Pass
+STU-1437,World History,93.3,66.7,62.8,9.8,Arts,North Campus,Pass
+STU-1267,Data Structures  ,96.4,99.1,100.0,15.0,Computer Science,West Campus,Distinction
+STU-1315,Marketing Fundamentals,49.0,,77.0,15.7,Business,North Campus,Pass
+STU-1462,Introduction to Statistics,62.2,71.1,69.2,12.8,business,West Campus,Pass
+STU-1065,Data Structures,86.9,,73.8,,Computer Science,City Campus,Pass
+STU-1339,Data Structures,85.8,89.8,100.0,8.2,Computer science,North Campus,Distinction
+STU-1256,Marketing Fundamentals,78.8,78.6,67.1,12.6,Business,City Campus,Pass
+STU-1468,Academic Writing,70.4,86.7,87.4,4.5,ARTS,West Campus,Distinction
+STU-1541,Physics I,64.8,82.3,85.9,10.0,Engineering,North Campus,Pass
+STU-1529,Psychology 101,70.1,,68.4,10.9,Arts,North Campus,Pass
+STU-1627,Introduction to Statistics,63.4,82.3,72.2,10.1,Business,City Campus,Pass
+STU-1557,World History,80.0,75.3,94.9,5.9,Arts,City Campus,Distinction
+STU-1209,Data Structures,71.6,71.1,51.7,3.7,Computer Science,City Campus,Pass
+STU-1288,Marketing Fundamentals,100.0,85.6,84.3,13.5,Business,City Campus,Pass
+STU-1002,Microeconomics,78.0,70.3,60.2,9.0,business,West Campus,Pass
+STU-1342,Psychology 101,79.8,93.3,78.6,8.5,Arts,West Campus,Pass
+STU-1270,Microeconomics,99.1,77.4,87.4,9.0,Business,West Campus,Pass
+STU-1266,Academic Writing,53.4,66.1,63.2,14.6,Arts,West Campus,Pass
+STU-1534,Microeconomics,75.7,77.7,72.9,11.0,business,North Campus,Pass
+STU-1537,Data Structures,60.1,66.4,67.7,7.8,Computer science,West Campus,Pass
+STU-1096,Introduction to Statistics,89.5,79.1,62.1,13.7,Business,North Campus,Pass
+STU-1632, Microeconomics ,90.4,89.7,100.0,13.1,Business,North Campus,Distinction
+STU-1043,World History,62.1,,81.5,7.7,arts,north campus,Pass
+STU-1528,World History  ,84.8%,94.2,100.0,5.4,Arts,West Campus,Distinction
+STU-1336,Psychology 101,82.8,96.4,100.0,14.8,Arts,City Campus,Distinction
+STU-1545,Physics I,,83.6,68.1,9.6,engineering,West Campus,Pass
+STU-1046,Calculus I,78.3,76.2,75.9,11.7,Engineering,West Campus,Pass
+STU-1162,Marketing Fundamentals,78.7,70.8,67.0,7.3,Business,North Campus ,Pass
+STU-1289,Psychology 101,40.4,76.5,54.5,2.9,Arts,North Campus,Pass
+STU-1617,Introduction to Statistics,90.0,88.5,92.1,,Business,City Campus,Distinction
+STU-1621,Academic Writing,100.0,77.8,61.1,5.2,Arts,North Campus,Pass
+STU-1316, Academic Writing ,68.0,87.6,87.8,10.3,Arts,West Campus,Distinction
+STU-1231,Calculus I,81.7,81.3,85.8,8.6,Engineering,North Campus ,Pass
+STU-1540,Organic Chemistry,93.5,89.0,91.8,5.6,Health Sciences,City Campus,Distinction
+STU-1077,Data Structures,91.0,76.0,51.9,8.8,Computer Science,North Campus,Pass
+STU-1635,Calculus I,69.8,74.9,78.7,10.9,engineering,North Campus,Pass
+STU-1248,Data Structures,100.0,85.6,78.4,10.4,Computer Science,North Campus ,Pass
+STU-1477,Academic Writing  ,76.6,72.5,71.2,4.9,Arts,North Campus,Pass
+STU-1086,Introduction to Statistics,73.0,71.5,66.5,3.1,Business,City  Campus,Pass
+STU-1470,Organic Chemistry,83.9,78.3,62.8,8.7,Health Sciences,North Campus,Pass
+STU-1226,Psychology 101,82.5,77.2,72.4,5.6,Arts,City  Campus,Pass
+STU-1332,Psychology 101,81.2,48.9,49.1,0.9,Arts,north campus,Fail
+STU-1234,Introduction to Statistics,80.5,,57.9,10.3,Business,North Campus ,Pass
+STU-1476,Academic Writing,100.0,89.9,88.4,10.9,Arts,North Campus,Distinction
+STU-1583,Marketing Fundamentals,55.2,99.8,61.7,8.7,Business,North Campus,Pass
+STU-1422,Data Structures,,91.8,100.0,14.2,Computer Science,City Campus,Distinction
+STU-1183,Marketing Fundamentals,99.3,93.6,81.7,13.3,BUSINESS,City Campus,Distinction
+STU-1333, Academic Writing ,80.5,67.2,72.2,9.1,Arts,West Campus,Pass
+STU-1439,Physics I,66.2,97.9,87.6,6.8,Engineering,city campus,Distinction
+STU-1050,Psychology 101,61.6,75.2,58.0,14.2,Arts,West Campus,Pass
+STU-1006,Introduction to Statistics,57.7,58.8,38.2,7.4,Business,West Campus,Fail
+STU-1530,World History,90.8,78.3,70.3,7.5,Arts,City Campus,Pass
+STU-1235,Organic Chemistry,95.5,65.7,72.8,0.0,Health Sciences,North Campus,Pass
+STU-1487,World History,60.5,69.3,73.6,7.0,arts,West Campus,Pass
+STU-1589,Academic Writing,87.4,93.9,83.3,14.3,Arts,West Campus,Distinction
+STU-1498,Psychology 101  ,74.6,82.2,75.6,6.1,Arts,West Campus,Pass
+STU-1107,Calculus I,85.4,67.4,69.7,10.0,Engineering,City Campus,Pass
+STU-1444,Microeconomics  ,100.0,97.9,100.0,15.9,Business,City Campus,Distinction
+STU-1489,Microeconomics,100.0,99.1,98.7,10.1,business,North Campus,Distinction
+STU-1013,Calculus I,72.8,,63.8,1.4,Engineering,North Campus,Pass
+STU-1191,Data Structures,100.0,85.3,74.3,6.8,Computer Science,City Campus,Pass
+STU-1283,Microeconomics,100.0,92.8,95.4,9.9,Business,West Campus,Distinction
+STU-1030,Academic Writing,70.8,69.1,51.2,7.9,Arts,City Campus,Pass
+STU-1170,Physics I,99.8,80.3,85.0,16.6,Engineering,City Campus,Pass
+STU-1181,Physics I,72.9,70.6,70.5,6.8,Engineering,North Campus,Pass
+STU-1101,Calculus I,99.3,83.9,75.0,1.5,Engineering,North Campus,Pass
+STU-1198,Academic Writing,100.0,100.0,94.3,14.6,Arts,North Campus,Distinction
+STU-1496,Organic Chemistry,89.7,81.1,71.6,1.6,Health Sciences,City Campus,Pass
+STU-1638,Marketing Fundamentals,79.0,70.8,61.3,9.4,Business,North Campus,Pass
+STU-1374,World History,74.9,93.9,76.2,5.8,Arts,North Campus ,Pass
+STU-1593,Calculus I,79.8,80.3,81.0,6.2,Engineering,North Campus,Pass
+STU-1461,Data Structures,78.8,95.3,72.4,7.8,Computer Science,West Campus,Pass
+STU-1414,Organic Chemistry,85.0,96.9,93.9,13.0,Health Sciences,City Campus,Distinction
+STU-1132,Introduction to Statistics,79.4,,54.2,11.8,Business,North Campus,Pass
+STU-1040,Physics I,100.0,93.1,85.1,1.4,Engineering,North Campus,Distinction
+STU-1435,Academic Writing,80.2,72.2,77.0,14.9,Arts,North Campus,Pass
+STU-1216,Calculus I  ,78.4,71.8,68.9,0.0,Engineering,City Campus,Pass
+STU-1556,Data Structures,94.8,84.8,70.0,10.1,Computer Science,City Campus,Pass
+STU-1567,Calculus I,77.2,65.9,61.0,10.5,Engineering,City Campus,Pass
+STU-1475,Data Structures,68.4,78.7,69.5,9.0,Computer Science,City Campus,Pass
+STU-1457,Calculus I,,82.3,68.3,17.7,Engineering,West Campus,Pass
+STU-1261,Psychology 101,72.3,84.3,73.6,4.4,ARTS,West Campus,Pass
+STU-1036,Physics I,76.2,81.9,91.4,12.8,Engineering,City Campus,Distinction
+STU-1310,Physics I,80.9,79.7,79.1,6.8,Engineering,City Campus,Pass
+STU-1277,World History,69.1,68.6,58.4,1.7,Arts,north campus,Pass
+STU-1394,Organic Chemistry,76.4,71.7,69.5,6.3,Health Sciences,North Campus,Pass
+STU-1108,Psychology 101,61.4,76.2,74.4,14.5,Arts,City Campus,Pass
+STU-1619,Calculus I,79.0,92.4,68.5,10.7,Engineering,City  Campus,Pass
+STU-1525,Microeconomics,70.6,62.4,61.0,6.5,Business,North Campus,Pass
+STU-1048,World History,94.4,82.9,83.7,,Arts,West Campus,Pass
+STU-1204,Academic Writing,86.2,76.3,67.3,14.4,Arts,North Campus,Pass
+STU-1606,Physics I,55.1,72.7,82.8,15.6,Engineering,City Campus,Pass
+STU-1022,Organic Chemistry,70.0,,77.4,14.7,Health Sciences,West Campus,Pass
+STU-1403,Microeconomics,53.6,49.5,47.0,7.6,Business,West Campus,Fail
+STU-1084,World History,89.9,80.3,49.3,7.5,Arts,North Campus,Pass
+STU-1131,World History,77.7,81.0,87.0,14.2,Arts,West Campus,Pass
+STU-1416,Psychology 101,100.0,87.8,85.4,3.7,Arts,West Campus,Distinction
+STU-1287,Psychology 101,100.0%,73.8,73.0,19.3,Arts,North Campus ,Pass
+STU-1124,Academic Writing,86.7,84.9,77.3,7.2,arts,West Campus,Pass
+STU-1034,Data Structures,93.6,82.8,79.2,6.2,Computer Science,North Campus,Pass
+STU-1517,World History,83.0,94.3,75.9,3.9,Arts,City Campus,Pass
+STU-1020,Marketing Fundamentals,77.2,95.3,91.0,18.0,Business,West Campus,Distinction
+STU-1607,Data Structures,62.8,71.6,69.3,6.5,Computer Science,North Campus,Pass
+STU-1220,Microeconomics,100.0,92.3,91.2,7.7,Business,City Campus,Distinction
+STU-1058,Microeconomics,76.8,63.9,71.7,10.9,Business,West Campus,Pass
+STU-1482, Microeconomics ,78.6,100.0,97.6,2.9,Business,North Campus,Distinction
+STU-1357,Psychology 101,81.8,79.7,65.9,9.0,Arts,City Campus,Pass
+STU-1225,World History,90.6,76.7,66.7,3.9,Arts,West Campus,Pass
+STU-1093,Data Structures,78.1,61.4,64.8,7.6,Computer Science,City Campus,Pass
+STU-1152,Microeconomics,98.7,77.6,87.8,7.9,Business,West Campus,Pass
+STU-1644,Academic Writing,63.9,68.2,60.2,3.9,Arts,North Campus,Pass
+STU-1318,Academic Writing,81.7,87.4,82.0,8.4,Arts,North Campus,Pass
+STU-1449,Psychology 101,92.0,73.5,61.6,14.5,Arts,west campus,Pass
+STU-1523,Data Structures,84.4,82.5,72.9,9.9,Computer Science,City Campus,Pass
+STU-1280,Organic Chemistry,87.3,64.0,65.2,2.8,Health Sciences,City Campus,Pass
+STU-1584,Data Structures,70.1,73.2,73.8,5.3,Computer Science,North Campus,Pass
+STU-1605,Physics I,88.1,94.9,94.5,14.9,Engineering,West Campus,Distinction
+STU-1350,Introduction to Statistics,74.8,75.4,58.3,7.4,Business,City Campus,Pass
+STU-1375,Psychology 101,100.0,79.4,79.8,15.6,arts,City Campus,Pass
+STU-1401,Data Structures,76.9,78.2,66.0,11.0,Computer Science,City Campus,Pass
+STU-1258,Data Structures,59.1,75.9,48.8,5.0,Computer Science,City Campus,Pass
+STU-1073,Microeconomics,86.8,83.6,71.7,13.0,BUSINESS,North Campus,Pass
+STU-1196,World History,82.1,,83.4,5.2,Arts,West Campus,Pass
+STU-1484,Microeconomics,72.6,79.6,64.5,11.7,Business,City Campus,Pass
+STU-1138,Calculus I,36.0,84.1,65.8,8.8,Engineering,North Campus,Pass
+STU-1495, Psychology 101 ,95.1,73.8,66.7,,Arts,North Campus,Pass
+STU-1551,Psychology 101,46.6,89.9,73.6,10.9,ARTS,North Campus,Pass
+STU-1463,Organic Chemistry,67.4,87.6,75.4,6.8,Health Sciences,North Campus,Pass
+STU-1202,Data Structures,99.6,79.3,62.5,6.3,Computer Science,West Campus,Pass
+STU-1313,Organic Chemistry,76.7,81.7,62.0,10.5,Health Sciences,West Campus,Pass
+STU-1291,World History,85.5,76.0,73.4,9.3,Arts,West Campus,Pass
+STU-1190,Introduction to Statistics,88.3,74.1,78.7,,Business,North Campus,Pass
+STU-1113,Organic Chemistry,93.0,73.0,96.5,6.3,Health Sciences,City Campus,Distinction
+STU-1184,Physics I,77.2,75.3,66.7,4.1,Engineering,West Campus,Pass
+STU-1153,Calculus I,69.7,85.7,72.4,11.5,Engineering,West Campus ,Pass
+STU-1326,Microeconomics,55.0,78.3,76.3,10.8,Business,City Campus,Pass
+STU-1045,Introduction to Statistics,80.5,84.4,72.6,16.0,Business,west campus,Pass
+STU-1445,Psychology 101,49.3,46.8,46.0,7.8,ARTS,City Campus,Fail
+STU-1007, Data Structures ,67.6,69.2,40.9,13.3,Computer Science,North Campus,Pass
+STU-1251,World History,90.3,86.2,85.3,7.5,Arts,West Campus,Distinction
+STU-1076,Data Structures,61.3,84.5,84.6,3.2,Computer science,West Campus,Pass
+STU-1513,Academic Writing,79.5,77.3,60.9,0.0,Arts,West Campus,Pass
+STU-1392,Physics I,80.8,76.9,70.2,,engineering,North Campus,Pass
+STU-1433,Microeconomics,91.9,89.7,92.9,7.1,business,city campus,Distinction
+STU-1069,Academic Writing,100.0,65.7,53.3,4.7,Arts,City Campus,Pass
+STU-1168,Data Structures,75.1,73.4,79.0,13.0,Computer Science,City Campus,Pass
+STU-1555,Marketing Fundamentals,69.0,74.7,68.5,8.0,Business,West Campus ,Pass
+STU-1367,Physics I,83.2,70.9,50.7,11.3,Engineering,North Campus,Pass
+STU-1346, Physics I ,80.5,,81.1,10.3,Engineering,North Campus,Pass
+STU-1585,Organic Chemistry,91.0,90.4,82.6,5.8,Health Sciences,West Campus,Distinction
+STU-1536,Introduction to Statistics,,92.9,85.8,9.4,Business,City Campus,Distinction
+STU-1399,Organic Chemistry,73.2,66.5,56.2,3.7,Health Sciences,City Campus,Pass
+STU-1186,Introduction to Statistics,68.9,79.2,72.1,5.1,business,City Campus,Pass
+STU-1349,Physics I,69.1,87.2,80.3,9.8,Engineering,North Campus,Pass
+STU-1616,Calculus I,,88.0,78.8,7.3,Engineering,North Campus,Pass
+STU-1212,Marketing Fundamentals,61.3,66.1,63.3,9.2,Business,West Campus,Pass
+STU-1580,World History,88.6,83.5,68.0,1.9,ARTS,City Campus,Pass
+STU-1503,Introduction to Statistics,89.1,87.0,99.1,6.1,Business,North Campus,Distinction
+STU-1538,Calculus I,92.7,65.2,70.4,6.6,Engineering,West Campus,Pass
+STU-1197,Academic Writing  ,92.1,79.0,80.9,8.4,Arts,West Campus,Pass
+STU-1176,Microeconomics,73.5,94.8,83.5,7.0,Business,West Campus,Distinction
